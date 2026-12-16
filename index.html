@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Siddhant Adhikari portfolio</title>
-<meta name="claude:search" content="An anime-styled developer portfolio for an AI engineer. It opens on a cel-shaded sunset sky with big clouds, falling cherry blossom petals and mountain ridges, beside a game-like status window. Chibi characters hang from the page and can be tapped to talk or dragged to swing, and a guide robot lists hidden achievements to find. Projects appear as a quest log of glowing system windows, followed by a manga panel quote, an experience timeline, a skill tree and a visual-novel contact box. Isekai theme, personal website.">
+<meta name="claude:search" content="An anime-styled developer portfolio for an AI engineer. It opens on a cel-shaded sunset sky with big clouds, falling cherry blossom petals and mountain ridges, beside a game-like status window. Chibi characters hang from the page and can be tapped to talk or dragged to swing, and a guide robot lists hidden achievements to find. Projects appear as a quest log of glowing system windows with app screenshots, followed by a manga panel quote, an experience timeline, a skill tree and a visual-novel contact box. Isekai theme, personal website.">
 <meta name="description" content="Siddhant Adhikari, AI engineer and B.Tech CSE student at UPES. LLM apps, AI-agent security, document AI and computer vision; ML intern at DRDO.">
 <meta property="og:title" content="Siddhant Adhikari · AI engineer">
 <meta property="og:description" content="LLM apps, AI-agent security, document AI and computer vision. ML intern at DRDO, web intern at NIC.">
@@ -130,6 +130,15 @@ h1{font-size:clamp(46px,7vw,92px);text-shadow:4px 4px 0 #ff5a4e}
 .fuse span{padding:10px 6px;border-radius:4px;background:#ffffff12}
 .fuse .hot{background:var(--acc);color:#fff;font-weight:700}
 .fuse em{font-style:normal;color:var(--cy)}
+.shot{grid-column:1/-1;margin:0;border:1.5px solid #7fe0ff44;border-radius:6px;overflow:hidden;background:#0f0b2e;box-shadow:6px 6px 0 #0e0a2a}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:#2a2160;font-size:13px;color:var(--mut)}
+.shot .bar i{width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.shot .bar i:nth-child(2){background:var(--pe)}
+.shot .bar i:nth-child(3){background:var(--cy)}
+.shot .bar span{margin-left:8px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shot a{display:block}
+.shot img{display:block;width:100%;height:auto}
+.shot a:hover img{opacity:.92}
 
 /* manga panel */
 #creed{background:#fff;color:#111;position:relative;overflow:hidden;padding-block:clamp(80px,11vw,150px)}
@@ -293,6 +302,7 @@ button.btn{font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
       <p class="cap">tests running in CI</p>
       <ol class="flow"><li>Question</li><li class="ar">→</li><li>LLM writes pandas</li><li class="ar">→</li><li>AST allowlist</li><li class="ar">→</li><li>Sandbox</li><li class="ar">→</li><li class="hot">Chart + insights</li></ol>
     </div>
+    <figure class="shot"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Aether AI · Ask your data</span></div><a href="assets/aether.webp" target="_blank" rel="noopener"><img src="assets/aether.webp" width="1100" height="668" loading="lazy" alt="Aether AI answering “Show the monthly revenue trend” with generated pandas code, a line chart and written insights"></a></figure>
   </article>
 
   <article class="win q">
@@ -311,6 +321,7 @@ button.btn{font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
       </div>
       <p class="cap">Attack success rate on attacks held out until the defence was frozen</p>
     </div>
+    <figure class="shot"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>AgentShield-X · Experiments and ablation study</span></div><a href="assets/agentshield.webp" target="_blank" rel="noopener"><img src="assets/agentshield.webp" width="1100" height="474" loading="lazy" alt="AgentShield-X experiments table comparing the baseline, each guard on its own and the full defence"></a></figure>
   </article>
 
   <article class="win q">
@@ -331,6 +342,7 @@ button.btn{font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
         <li style="--c:#ff5a4e">Fix failures, repeat<small>critic-optimizer</small></li>
       </ol>
     </div>
+    <figure class="shot"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>ForgeAI · Run report</span></div><a href="assets/forgeai.webp" target="_blank" rel="noopener"><img src="assets/forgeai.webp" width="1100" height="516" loading="lazy" alt="ForgeAI run report for an HR helper agent: 19 of 20 eval cases pass"></a></figure>
   </article>
 
   <article class="win q">
