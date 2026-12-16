@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siddhant Adhikari · AI engineer</title>
+  <meta name="description" content="Siddhant Adhikari builds AI apps end to end: LLM data analytics, security for tool-using AI agents, agents that build and test other agents, and fine-tuned vision-language models.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Siddhant Adhikari · AI engineer">
+  <meta property="og:description" content="AI apps from model to deployed product: Aether AI, AgentShield-X, ForgeAI and more.">
+  <meta property="og:url" content="https://tensei3011.github.io/">
+  <meta property="og:image" content="https://tensei3011.github.io/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236c63ff'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Siddhant Adhikari</a>
+      <nav aria-label="Sections">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">AI engineer · Student at UPES, Dehradun</p>
+      <h1>I build AI apps end to end, <span class="grad">from model to deployed product.</span></h1>
+      <p class="lede">LLM data analytics, security for tool-using AI agents, agents that build and test other agents, and fine-tuned vision-language models. My rule throughout: check what the model claims before it is allowed to matter.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/TENSEI3011">GitHub profile</a>
+      </div>
+      <ul class="stats" aria-label="Highlights">
+        <li><strong>3</strong><span>apps live online</span></li>
+        <li><strong>42.9% → 0%</strong><span>attack success with AgentShield-X</span></li>
+        <li><strong>492</strong><span>tests in CI on Aether AI</span></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Featured projects</h2>
+
+      <article class="feature">
+        <a class="shot" href="https://aether-frontend-f0tf.onrender.com">
+          <img src="assets/aether.webp" width="1400" height="1209" loading="lazy"
+               alt="Aether AI answering 'Show the monthly revenue trend' with the generated pandas code, a line chart and written insights">
+        </a>
+        <div class="feature-text">
+          <h3>Aether AI</h3>
+          <p class="tagline">Ask a spreadsheet questions in plain English, by typing or speaking.</p>
+          <ul class="points">
+            <li>An LLM writes the pandas code; an AST allowlist and a restricted sandbox decide whether it may run.</li>
+            <li>Answers come back as a chart, a table and written insights, with follow-up questions that keep context.</li>
+            <li>Fails over across Groq and Gemini models, tracks quotas and caches responses.</li>
+            <li>Built-in anomaly detection, clustering and forecasting.</li>
+          </ul>
+          <p class="metric"><strong>492 tests</strong> in CI · Docker on Render · Neon PostgreSQL</p>
+          <ul class="tags"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Groq</li><li>Docker</li></ul>
+          <p class="links">
+            <a class="btn primary small" href="https://aether-frontend-f0tf.onrender.com">Live demo</a>
+            <a class="btn small" href="https://github.com/TENSEI3011/Aether-AI-Platform">Code</a>
+            <a class="btn small" href="https://github.com/TENSEI3011/Aether-AI-Platform/releases/tag/v1.0.0">v1.0.0</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="feature wide">
+        <a class="shot" href="https://github.com/TENSEI3011/agentshield-x-ai-workspace">
+          <img src="assets/agentshield.webp" width="1400" height="603" loading="lazy"
+               alt="AgentShield-X dashboard comparing attack success, task success and false blocking across 13 defence configurations">
+        </a>
+        <div class="feature-text">
+          <h3>AgentShield-X</h3>
+          <p class="tagline">A runtime security layer for AI agents that use tools.</p>
+          <ul class="points">
+            <li>Guards on input, tool calls, memory writes and output, plus a policy engine, risk scoring and provenance tracking.</li>
+            <li>A behavioural anomaly detector trained on the agent's own telemetry.</li>
+            <li>Tested with attack suites in a sandbox that has no internet access, including attacks written after the defence was frozen.</li>
+          </ul>
+          <p class="metric">Attack success <strong>42.9% → 0%</strong> on the original suite, <strong>72.7% → 18.2%</strong> on held-out attacks</p>
+          <ul class="tags"><li>Python</li><li>LiteLLM</li><li>scikit-learn</li><li>MCP</li><li>Docker</li></ul>
+          <p class="links">
+            <a class="btn small" href="https://github.com/TENSEI3011/agentshield-x-ai-workspace">Code</a>
+            <a class="btn small" href="https://github.com/TENSEI3011/agentshield-x-ai-workspace/releases/tag/v1.0.0">v1.0.0</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <a class="shot" href="https://forgeai-ocean.streamlit.app/">
+          <img src="assets/forgeai.webp" width="1400" height="657" loading="lazy"
+               alt="ForgeAI's Runs tab showing the report of a generated HR policy agent: 19 of 20 eval cases pass">
+        </a>
+        <div class="feature-text">
+          <h3>ForgeAI</h3>
+          <p class="tagline">The agent that builds agents.</p>
+          <ul class="points">
+            <li>From a one-paragraph brief and a folder of documents, it drafts an agent: prompt, retrieval and tools.</li>
+            <li>Generates the agent's tests, judges the answers with a model from a different family, and fixes failures in a critic-optimizer loop.</li>
+            <li>Ends with an honest quality report, with held-out cases never used for fixing.</li>
+          </ul>
+          <p class="metric"><strong>19/20</strong> eval cases pass on the HR policy run · runs on small local models</p>
+          <ul class="tags"><li>Python</li><li>RAG</li><li>LLM evals</li><li>Ollama</li><li>Streamlit</li></ul>
+          <p class="links">
+            <a class="btn primary small" href="https://forgeai-ocean.streamlit.app/">Live app</a>
+            <a class="btn small" href="https://github.com/TENSEI3011/ForgeAI">Code</a>
+            <a class="btn small" href="https://github.com/TENSEI3011/ForgeAI/releases/tag/v1.0.0">v1.0.0</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap section">
+      <h2>More projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="https://github.com/TENSEI3011/llm-failover-chatbot">LLM Failover Chatbot</a></h3>
+          <p>Keeps answering when an LLM API key fails: requests fail over across a pool of keys, responses are cached and chat history is kept per session.</p>
+          <ul class="tags"><li>React</li><li>FastAPI</li><li>LiteLLM</li><li>SQLite</li></ul>
+          <p class="card-links"><a href="https://lyftr-chatbot-psi.vercel.app">Live demo</a> · <a href="https://github.com/TENSEI3011/llm-failover-chatbot">Code</a></p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/TENSEI3011/Florence2-ID-Document-Finetuning">Florence-2 ID Extraction</a></h3>
+          <p>Fine-tuned Florence-2 (232M) with a hand-written PyTorch training loop to read the name, date of birth and ID number from ID-card images, tested on clean and degraded inputs.</p>
+          <ul class="tags"><li>PyTorch</li><li>Hugging Face</li><li>LoRA</li></ul>
+          <p class="card-links"><a href="https://github.com/TENSEI3011/Florence2-ID-Document-Finetuning">Code</a></p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/TENSEI3011/face-recognition-skewed-images">Face Recognition for UAVs</a></h3>
+          <p>Recognises faces in oblique, low-resolution drone footage: SCRFD detection, liveness checks against spoofing, and HOG, LBP and ArcFace features fused through PCA into an SVM.</p>
+          <ul class="tags"><li>InsightFace</li><li>scikit-learn</li><li>FastAPI</li></ul>
+          <p class="card-links"><a href="https://github.com/TENSEI3011/face-recognition-skewed-images">Code</a></p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/TENSEI3011/Stock-Market-Portfolio-Analyzer">Stock Portfolio Analyzer</a></h3>
+          <p>Builds an optimal NSE stock portfolio with Modern Portfolio Theory: 10,000 simulated portfolios, the efficient frontier and the maximum-Sharpe allocation.</p>
+          <ul class="tags"><li>Streamlit</li><li>pandas</li><li>yfinance</li></ul>
+          <p class="card-links"><a href="https://github.com/TENSEI3011/Stock-Market-Portfolio-Analyzer">Code</a></p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/TENSEI3011/Crime-Analysis-Dashboard">Crime Analysis Dashboard</a></h3>
+          <p>A Power BI dashboard of 2.03 million recorded crimes against women in India (2018–2022), by state, district, category and year.</p>
+          <ul class="tags"><li>Power BI</li><li>DAX</li><li>Data analysis</li></ul>
+          <p class="card-links"><a href="https://github.com/TENSEI3011/Crime-Analysis-Dashboard">Code</a></p>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/TENSEI3011/LeetCode-solutions-">LeetCode in C++</a></h3>
+          <p>My solutions to LeetCode problems in C++, covering the core algorithms and data structures.</p>
+          <ul class="tags"><li>C++</li><li>Algorithms</li></ul>
+          <p class="card-links"><a href="https://github.com/TENSEI3011/LeetCode-solutions-">Code</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap section">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python · C++ · JavaScript · HTML and CSS</dd></div>
+        <div><dt>AI and ML</dt><dd>PyTorch · Hugging Face · scikit-learn · pandas · NumPy · LLM APIs (Groq, Gemini) · Ollama · LiteLLM · RAG · LLM evaluation</dd></div>
+        <div><dt>Web and data</dt><dd>FastAPI · React · Vite · PostgreSQL · SQLite · Streamlit · Power BI</dd></div>
+        <div><dt>Shipping</dt><dd>Docker · GitHub Actions · Render · Vercel · Neon</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="wrap section contact">
+      <h2>Get in touch</h2>
+      <p>I'm open to AI and software engineering opportunities.</p>
+      <p class="actions"><a class="btn primary" href="https://github.com/TENSEI3011">Find me on GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2026 Siddhant Adhikari · Plain HTML and CSS, hosted on GitHub Pages</p>
+  </footer>
+</body>
+</html>
